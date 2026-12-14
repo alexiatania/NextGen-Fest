@@ -1,0 +1,828 @@
+
+/* GENERAL SETTINGS */
+
+
+:root {
+    --plum: #69466F;
+    --yellow: #F4BE3D;
+    --teal: #075B63;
+    --blue: #29314F;
+    --dark: #111321;
+    --white: #F5F2EA;
+}
+
+body {
+    background-color: var(--dark);
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    margin: 0;
+}
+
+/* HEADINGS */
+
+h1, h2, h3 {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 700;
+}
+
+h1 {
+    color: var(--yellow);
+    font-size: 4rem;
+}
+
+/* PARAGRAPHS */
+
+p {
+    line-height: 1.7;
+}
+
+/* NAVIGATION BAR */
+
+.festival-navbar {
+    background-color: #581F35;
+    padding: 20px 0;
+    border-bottom: 3px solid #66749A;
+}
+
+.navbar-brand {
+    color: var(--yellow) !important;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 1.4rem;
+}
+
+.nav-link {
+    color: var(--white) !important;
+    margin-left: 15px;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--yellow) !important;
+}
+
+/* HERO SECTION */
+
+.hero-section {
+    background: linear-gradient(
+        135deg,
+        var(--blue),
+        var(--plum),
+        var(--dark)
+    );
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.hero-label {
+    color: var(--yellow);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.hero-headliners {
+    margin-bottom: 30px;
+}
+
+.hero-headliners h1 {
+    color: var(--white);
+    font-size: clamp(1.8rem, 5vw, 4rem);
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 10px;
+}
+
+.hero-button {
+    background-color: var(--yellow);
+    color: var(--dark);
+    padding: 14px 28px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    border-radius: 3px;
+    transition: background-color 0.3s ease;
+}
+
+.hero-button:hover {
+    background-color: var(--teal);
+    color: var(--white);
+}
+
+/* COUNTDOWN SECTION */
+
+.countdown-section {
+    background-color: var(--dark);
+    padding: 70px 0;
+}
+
+.countdown-title {
+    color: var(--white);
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 700;
+    margin-bottom: 35px;
+}
+
+.countdown-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.countdown-box {
+    background-color: #581F35;
+    min-width: 120px;
+    padding: 20px 15px;
+    border-bottom: 4px solid #8A405B;
+}
+
+.countdown-box span {
+    display: block;
+    color: var(--yellow);
+    font-size: 2.8rem;
+    font-weight: 700;
+}
+
+.countdown-box p {
+    color: var(--white);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin: 5px 0 0;
+}
+
+.countdown-date {
+    color: var(--white);
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    margin-top: 30px;
+}
+
+@media (max-width: 576px) {
+    .countdown-container {
+        gap: 10px;
+    }
+
+    .countdown-box {
+        min-width: 65px;
+        padding: 15px 10px;
+    }
+
+    .countdown-box span {
+        font-size: 2rem;
+    }
+}
+
+/* ABOUT SECTION */
+
+.about-section {
+    background-color: var(--teal);
+    padding: 100px 0;
+}
+
+.section-label {
+    color: var(--yellow);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.about-title {
+    color: var(--white);
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 30px;
+}
+
+.about-title span {
+    color: var(--yellow);
+    display: block;
+}
+
+.about-text {
+    color: var(--white);
+    font-size: 1rem;
+    line-height: 1.8;
+    max-width: 600px;
+}
+.about-highlights {
+    background-color: var(--plum);
+    padding: 35px;
+    margin-top: 20px;
+}
+
+.highlight-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.highlight-item:last-child {
+    border-bottom: none;
+}
+
+.highlight-number {
+    color: var(--yellow);
+    font-size: 2.5rem;
+    font-weight: 700;
+    min-width: 65px;
+}
+
+.highlight-text {
+    color: var(--white);
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.about-text {
+    max-width: 600px;
+}
+
+.about-highlights {
+    width: 100%;
+    max-width: none;
+    margin-left: 0;
+}
+
+.about-text {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+/* FESTIVAL HIGHLIGHTS */
+
+.about-highlights {
+    background-color: var(--plum);
+    padding: 35px;
+    margin-top: 20px;
+}
+
+.highlight-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.highlight-item:last-child {
+    border-bottom: none;
+}
+
+.highlight-number {
+    color: var(--yellow);
+    font-size: 2.5rem;
+    font-weight: 700;
+    min-width: 65px;
+}
+
+.highlight-text {
+    color: var(--white);
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+/* LINEUP SECTION */
+
+.lineup-section {
+    background-color: var(--dark);
+    padding: 100px 0;
+}
+
+.lineup-title {
+    color: var(--yellow);
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.lineup-description {
+    color: var(--white);
+    font-size: 1rem;
+}
+
+.artist-card {
+    background-color: var(--blue);
+    height: 100%;
+    overflow: hidden;
+}
+
+.artist-info {
+    padding: 25px;
+}
+
+.artist-genre {
+    color: var(--yellow);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.artist-info h3 {
+    color: var(--white);
+    font-size: 1.6rem;
+    margin: 10px 0;
+}
+
+.artist-info h3.headliner {
+    color: #8A405B;
+}
+
+.artist-info p:last-child {
+    color: var(--white);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* FESTIVAL DETAILS */
+.festival-details {
+    background-color: var(--blue);
+    padding: 35px 0;
+    border-top: 1px solid rgba(244, 190, 61, 0.3);
+    border-bottom: 1px solid rgba(244, 190, 61, 0.3);
+}
+
+.detail-item {
+    padding: 10px;
+}
+
+.detail-label {
+    color: var(--yellow);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+}
+
+.detail-item h3 {
+    color: var(--white);
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.detail-item p:last-child {
+    color: var(--white);
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    margin-bottom: 0;
+}
+.highlights-heading {
+    color: var(--yellow);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.day-headliner {
+    color: var(--yellow);
+    font-size: 1.35rem;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 12px 0 20px;
+}
+
+.day-artists {
+    color: var(--white);
+    font-size: 0.95rem;
+    font-weight: 600;
+    line-height: 2;
+    letter-spacing: 0.5px;
+}
+
+/* RISING SUN */
+
+.rising-section {
+    background-color: var(--teal);
+    padding: 100px 0;
+}
+
+.rising-section .col-lg-7 {
+    text-align: center;
+}
+
+.rising-title {
+    color: var(--yellow);
+    font-size: clamp(3rem, 6vw, 5rem);
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.rising-text {
+    color: var(--white);
+    font-size: 1rem;
+    line-height: 1.8;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.rising-button {
+    display: inline-block;
+    background-color: var(--yellow);
+    color: var(--dark);
+    padding: 14px 28px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    border-radius: 3px;
+    margin-top: 15px;
+}
+
+.rising-button:hover {
+    background-color: var(--plum);
+    color: var(--white);
+}
+
+.rising-feature {
+    background-color: var(--plum);
+    padding: 45px 35px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    max-width: 450px;
+    margin: 20px auto 0;
+}
+
+.rising-feature span {
+    color: var(--yellow);
+    font-size: clamp(1.2rem, 2vw, 1.7rem);
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+/* FESTIVAL EXPERIENCE */
+.experience-section {
+    background-color: var(--dark);
+    padding: 100px 0;
+}
+
+.experience-title {
+    color: var(--yellow);
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.experience-description {
+    color: var(--white);
+    font-size: 1rem;
+}
+
+.experience-card {
+    background-color: var(--blue);
+    height: 100%;
+    overflow: hidden;
+}
+
+.experience-image {
+    height: 230px;
+    overflow: hidden;
+    background-color: var(--plum);
+}
+
+.experience-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.experience-info {
+    padding: 22px;
+}
+
+.experience-info h3 {
+    color: var(--yellow);
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+}
+
+.experience-info p {
+    color: var(--white);
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+.experience-tag {
+    color: var(--yellow);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.nebula-feature {
+    background-color: var(--plum);
+    padding: 45px 20px;
+    margin-top: 60px;
+}
+
+.nebula-feature h2 {
+    color: var(--yellow);
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.nebula-feature p:last-child {
+    color: var(--white);
+}
+
+.nebula-image {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+    .nebula-image {
+        height: 240px;
+    }
+}
+
+/* GALLERY */
+.gallery-section {
+    background-color: var(--blue);
+    padding: 100px 0;
+}
+
+.gallery-title {
+    color: var(--yellow);
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.gallery-description {
+    color: var(--white);
+    font-size: 1rem;
+}
+
+#festivalGallery {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+#festivalGallery .carousel-item img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    #festivalGallery .carousel-item img {
+        height: 280px;
+    }
+}
+
+/* TICKETS */
+.tickets-section {
+    background-color: var(--dark);
+    padding: 100px 0;
+}
+
+.tickets-title {
+    color: var(--yellow);
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.tickets-description {
+    color: var(--white);
+    font-size: 1rem;
+}
+
+.ticket-card {
+    background-color: var(--blue);
+    color: var(--white);
+    padding: 35px 28px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.ticket-label {
+    color: var(--yellow);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.ticket-card h3 {
+    font-size: 1.7rem;
+    font-weight: 700;
+    margin: 12px 0;
+}
+
+.ticket-price {
+    color: var(--yellow);
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.ticket-description {
+    color: var(--white);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.ticket-card hr {
+    border-color: rgba(255, 255, 255, 0.3);
+    margin: 20px 0;
+}
+
+.ticket-card > p:not(.ticket-label):not(.ticket-price):not(.ticket-description) {
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+.featured-ticket {
+    background-color: var(--plum);
+    transform: translateY(-10px);
+}
+
+.vip-ticket {
+    background-color: var(--teal);
+}
+
+.ticket-button {
+    background-color: var(--yellow);
+    color: var(--dark);
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 12px 18px;
+    border-radius: 3px;
+    margin-top: auto;
+}
+
+.ticket-button:hover {
+    background-color: var(--white);
+    color: var(--dark);
+}
+
+@media (max-width: 991px) {
+    .featured-ticket {
+        transform: none;
+    }
+}
+
+/* FAQ */
+.faq-section {
+    background-color: var(--blue);
+    padding: 100px 0;
+}
+
+.faq-title {
+    color: var(--yellow);
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.faq-description {
+    color: var(--white);
+    font-size: 1rem;
+}
+
+.accordion-item {
+    background-color: var(--dark);
+    border: 1px solid rgba(244, 190, 61, 0.25);
+    margin-bottom: 12px;
+}
+
+.accordion-button {
+    background-color: var(--dark);
+    color: var(--white);
+    font-weight: 600;
+    padding: 22px;
+    box-shadow: none;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: var(--plum);
+    color: var(--yellow);
+    box-shadow: none;
+}
+
+.accordion-button::after {
+    filter: brightness(0) invert(1);
+}
+
+.accordion-body {
+    background-color: var(--dark);
+    color: var(--white);
+    line-height: 1.7;
+    padding: 22px;
+}
+
+/* FOOTER */
+.festival-footer {
+    background-color: #581F35;
+    padding: 70px 0 25px;
+    border-top: 4px solid #66749A;
+}
+
+.footer-brand {
+    color: #66749A;
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.footer-tagline {
+    color: var(--white);
+    font-size: 1rem;
+    margin-bottom: 25px;
+}
+
+.footer-location {
+    color: var(--yellow);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.footer-heading {
+    color: #66749A;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--yellow);
+}
+
+.footer-contact {
+    color: var(--white);
+    font-size: 0.9rem;
+    margin-top: 20px;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(245, 242, 234, 0.2);
+    margin-top: 50px;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: var(--white);
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.footer-social-links i {
+    display: inline-block;
+    width: 25px;
+    font-size: 1.1rem;
+    margin-right: 5px;
+}
+
+.footer-social-links a:hover i {
+    color: var(--yellow);
+}
+
+.footer-contact a {
+    color: var(--yellow);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-contact a:hover {
+    color: var(--white);
+}

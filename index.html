@@ -1,0 +1,773 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Alternative Music Festival</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Our own CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION BAR -->
+<nav class="navbar navbar-expand-lg navbar-dark festival-navbar">
+    <div class="container">
+
+        <!-- Festival name / logo -->
+    <a class="navbar-brand mx-auto" href="#">NEXTGEN FEST</a>
+
+        <!-- Mobile hamburger button -->
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#festivalMenu"
+            aria-controls="festivalMenu"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navigation links -->
+        <div class="collapse navbar-collapse" id="festivalMenu">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#lineup">Lineup</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#gallery">Gallery</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#tickets">Tickets</a>
+                </li>
+
+            </ul>
+        </div>
+
+    </div>
+</nav>
+  
+<main class="container text-center py-5">
+
+    <p class="text-uppercase">
+        Come as you are, Leave a little different · Cluj-Napoca
+    </p>
+
+<!-- HERO SECTION -->
+
+<section class="hero-section">
+    <div class="container text-center">
+
+        <p class="hero-label">
+            CLUJ-NAPOCA · 23–25 JULY 2027
+        </p>
+
+        <div class="hero-headliners">
+            <h1>THE WARNING</h1>
+            <h1>BRING ME THE HORIZON</h1>
+            <h1>THE PRODIGY</h1>
+        </div>
+
+        <a href="#lineup" class="btn hero-button">
+            DISCOVER THE FULL LINEUP
+        </a>
+
+    </div>
+</section>
+
+<!-- FESTIVAL DETAILS -->
+<section class="festival-details">
+    <div class="container">
+        <div class="row text-center">
+
+            <div class="col-4 detail-item">
+                <p class="detail-label">WHEN</p>
+                <h3>23–25</h3>
+                <p>JULY 2027</p>
+            </div>
+
+            <div class="col-4 detail-item">
+                <p class="detail-label">WHERE</p>
+                <h3>CLUJ</h3>
+                <p>ROMANIA</p>
+            </div>
+
+            <div class="col-4 detail-item">
+                <p class="detail-label">WHAT</p>
+                <h3>3 DAYS</h3>
+                <p>OF MUSIC</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- COUNTDOWN SECTION -->
+<section class="countdown-section">
+    <div class="container text-center">
+        <p class="section-label">THE COUNTDOWN BEGINS</p>
+        <h2 class="countdown-title">NEXTGEN FEST 2027</h2>
+
+        <div class="countdown-container">
+            <div class="countdown-box">
+                <span id="days">000</span>
+                <p>DAYS</p>
+            </div>
+
+            <div class="countdown-box">
+                <span id="hours">00</span>
+                <p>HOURS</p>
+            </div>
+
+            <div class="countdown-box">
+                <span id="minutes">00</span>
+                <p>MINUTES</p>
+            </div>
+
+            <div class="countdown-box">
+                <span id="seconds">00</span>
+                <p>SECONDS</p>
+            </div>
+        </div>
+
+        <p class="countdown-date">23–25 JULY 2027 · CLUJ-NAPOCA</p>
+    </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about" class="about-section">
+
+    <div class="container">
+
+        <div class="row align-items-center" 
+            <!-- Main introduction -->
+            <div class="col-lg-7">
+
+                <p class="section-label">
+    A DIFFERENT KIND OF FESTIVAL
+</p>
+                <h2 class="about-title">
+                    Music brings us together.
+                    <span>Curiosity takes us further.</span>
+                </h2>
+
+                <p class="about-text text-center">
+                    Three exciting days full of energy, power,
+                    creativity and self-expression, right in the
+                    heart of Transylvania.
+                </p>
+
+                <p class="about-text text-center">
+                    From established names to the next generation
+                    of musicians, our festival creates
+                    a space for discovering new sounds, meeting
+                    like-minded people and experiencing music
+                    beyond the ordinary. 
+                    Come along and you might find your next obsession.
+                </p>
+
+            </div>
+
+            <!-- Festival highlights -->
+            <div class="col-lg-5">
+<div class="about-highlights">
+    <div class="highlights-heading">THE FESTIVAL AT A GLANCE ✳</div>
+                    <div class="highlight-item">
+                        <span class="highlight-number">03</span>
+                        <span class="highlight-text">Magical days</span>
+                    </div>
+
+                    <div class="highlight-item">
+                        <span class="highlight-number">∞</span>
+                        <span class="highlight-text">New sounds to discover</span>
+                    </div>
+
+                    <div class="highlight-item">
+                        <span class="highlight-number">01</span>
+                        <span class="highlight-text">Community, many voices</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <div class="container text-center">
+
+        <p class="hero-label">
+            CLUJ-NAPOCA · THREE DAYS · 23–25 JULY 2027
+        </p>
+
+        <h1 class="hero-title">
+            COME AS YOU ARE <br>
+            LEAVE A LITTLE DIFFERENT.
+        </h1>
+
+        <p class="hero-description">
+            Three days of alternative sounds, unexpected discoveries
+            and unforgettable nights.
+        </p>
+
+        <a href="#lineup" class="btn hero-button">
+            EXPLORE THE LINEUP
+        </a>
+
+    </div>
+</section>
+
+<!-- LINEUP SECTION -->
+<section id="lineup" class="lineup-section">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <p class="section-label">STARLIGHT · MAIN STAGE</p>
+            <h2 class="lineup-title">The Lineup.</h2>
+            <p class="lineup-description">
+                Three days. Twelve artists. One unforgettable weekend.
+        </p>
+        </div>
+
+        
+
+<!-- FESTIVAL DAYS -->
+<div class="row g-4">
+
+    <!-- FRIDAY -->
+    <div class="col-md-4">
+        <div class="artist-card">
+            <div class="artist-info">
+                <p class="artist-genre">FRIDAY · 23 JULY</p>
+                <h3 class="headliner">THE WARNING</h3>
+                <p class="day-artists">
+                    ROYAL BLOOD<br>
+                    DORA GAITANOVICI<br>
+                    E-AN-NA
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- SATURDAY -->
+    <div class="col-md-4">
+        <div class="artist-card">
+            <div class="artist-info">
+                <p class="artist-genre">SATURDAY · 24 JULY</p>
+                <h3 class="headliner">BRING ME THE HORIZON</h3>
+                <p class="day-artists">
+                    NOVA TWINS<br>
+                    VIȚA DE VIE<br>
+                    BUCOVINA
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- SUNDAY -->
+    <div class="col-md-4">
+        <div class="artist-card">
+            <div class="artist-info">
+                <p class="artist-genre">SUNDAY · 25 JULY</p>
+                <h3 class="headliner">THE PRODIGY</h3>
+                <p class="day-artists">
+                    SPIRITBOX<br>
+                    ALTERNOSFERA<br>
+                    WARGASM UK
+                </p>
+            </div>
+        </div>
+    </div>
+
+</div>
+</section>
+
+<!-- RISING SUN -->
+<section id="rising-sun" class="rising-section">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-lg-7">
+                <p class="section-label">DISCOVERY STAGE</p>
+                <h2 class="rising-title">RISING SUN</h2>
+
+                <p class="rising-text">
+                    Every big name starts somewhere. Rising Sun is
+                    dedicated to emerging artists, independent bands
+                    and fresh sounds waiting to be discovered.
+                </p>
+
+                <p class="rising-text">
+                    From local talent to new voices from across the
+                    world, this is where the next generation of
+                    the alt scene takes the stage.
+                </p>
+
+                <a href="#artist-application" class="btn rising-button">
+                    APPLY FOR 2028
+                </a>
+            </div>
+
+            <div class="col-lg-5">
+                <div class="rising-feature">
+                    <span>NEW VOICES.</span>
+                    <span>FRESH SOUNDS.</span>
+                    <span>YOUR NEXT DISCOVERY.</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FESTIVAL EXPERIENCE -->
+<section id="experience" class="experience-section">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <p class="section-label">BEYOND THE STAGES</p>
+            <h2 class="experience-title">The world is yours.</h2>
+            <p class="experience-description">
+                Music is only the beginning. Explore everything happening around the festival.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-4">
+                <div class="experience-card">
+                    <div class="experience-image">
+                        <img src="images/Pexels-Ana.jpg" alt="Festival photo installations">
+                    </div>
+                    <div class="experience-info">
+                        <h3>Photo Spots</h3>
+                        <p>Plenty of cool spots to capture your festival memories. Find them all!</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="experience-card">
+                    <div class="experience-image">
+                        <img src="images/Pexels-Chris.jpg" alt="Outdoor hammock area">
+                    </div>
+                    <div class="experience-info">
+                        <h3>Hammock Zone</h3>
+                        <p>Take a breath, slow it down, and enjoy the moment. When you need a moment away from the noise, this is your spot.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="experience-card">
+                    <div class="experience-image">
+                        <img src="images/Pexels-Festival-Games.jpg" alt="Outdoor festival games">
+                    </div>
+                    <div class="experience-info">
+                        <h3>Games & Activities</h3>
+                        <p>Challenge your friends, test your skills and see who takes the win. Just have fun.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="experience-card">
+                    <div class="experience-image">
+                        <img src="images/Pexels-MinaBaser.jpg" alt="Creative arts and crafts workshop">
+                    </div>
+                    <div class="experience-info">
+                        <h3>Creative Workshops</h3>
+                        <p>Get creative, make a mess and leave with something of your own.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="experience-card">
+                    <div class="experience-image">
+                        <img src="images/Pexels-Guitars.jpg" alt="Musical instrument workshop">
+                    </div>
+                    <div class="experience-info">
+                        <h3>Instrument Discovery</h3>
+                        <p>Try different instruments and experiment with music production during this special one-day session.</p>
+                        <span class="experience-tag">ONE-DAY SPECIAL</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="experience-card">
+                    <div class="experience-image">
+                        <img src="images/Pexels-Ruben.jpg" alt="Festival food trucks">
+                    </div>
+                    <div class="experience-info">
+                        <h3>Food & Drinks</h3>
+                        <p>Food trucks, street food, sweet treats and refreshing drinks throughout the festival.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>        
+<!-- NEBULA -->
+<div class="nebula-feature">
+    <div class="row align-items-center g-4">
+        <div class="col-lg-5 text-center text-lg-start">
+            <p class="section-label">WHEN THE SUN GOES DOWN</p>
+            <h2>NEBULA</h2>
+            <p> As the sun goes down, the energy shifts. Step into a world
+    of electronic beats, glowing lights and late-night dancing.
+    Grab a drink at the festival bar, lose yourself on the dance
+    floor or unwind in one of the chill-out corners. Whether
+    you're here to dance until sunrise or just soak up the
+    atmosphere, NEBULA has a place for you.</p>
+        </div>
+
+        <div class="col-lg-7">
+            <img src="images/Pexels-RiccardoVespa.jpg"
+                 alt="Electronic music stage illuminated at night"
+                 class="nebula-image">
+        </div>
+    
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="gallery-section">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <p class="section-label">THE FESTIVAL EXPERIENCE</p>
+            <h2 class="gallery-title">A weekend to remember.</h2>
+            <p class="gallery-description">
+                Three days of music, discovery and unforgettable moments.
+                See last year's vibes and get ready for the next edition.
+            </p>
+        </div>
+
+        <div id="festivalGallery" class="carousel slide" data-bs-ride="carousel">
+
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#festivalGallery" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#festivalGallery" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#festivalGallery" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                <button type="button" data-bs-target="#festivalGallery" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                <button type="button" data-bs-target="#festivalGallery" data-bs-slide-to="4" aria-label="Slide 5"></button>
+                <button type="button" data-bs-target="#festivalGallery" data-bs-slide-to="5" aria-label="Slide 6"></button>
+            </div>
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <img src="images/Pexels-Bence-Szemerey.jpg" class="d-block w-100" alt="Festival crowd enjoying live music">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="images/Pexels-Gigxels.jpg" class="d-block w-100" alt="Band performing on stage">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="images/Pexels-NyZoltan.jpg" class="d-block w-100" alt="Festival lights and nighttime atmosphere">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="images/Pexels-Caleboquendo.jpg" class="d-block w-100" alt="Festival crowd enjoying live music">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="images/Pexels-Kelly.jpg" class="d-block w-100" alt="Festival stage illuminated at night">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="images/Pexels-Laptop.jpg" class="d-block w-100" alt="Festival creative activities">
+                </div>
+
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#festivalGallery" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#festivalGallery" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+
+        </div>
+    </div>
+</section>
+
+<!-- TICKETS -->
+<section id="tickets" class="tickets-section">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <p class="section-label">YOUR WEEKEND STARTS HERE</p>
+            <h2 class="tickets-title">Find your way in.</h2>
+            <p class="tickets-description">
+                Choose your ticket and join us for three days of pure magic.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- DAY PASS -->
+            <div class="col-md-6 col-lg-4">
+                <div class="ticket-card">
+                    <p class="ticket-label">ONE DAY</p>
+                    <h3>Day Pass</h3>
+                    <p class="ticket-price">€45</p>
+                    <p class="ticket-description">
+                        One day access, all stages and activities.
+                    </p>
+                    <hr>
+                    <p>✓ Choose your festival day</p>
+                    <p>✓ Access to all stages</p>
+                    <a href="#faq" class="btn ticket-button">GET TICKETS</a>
+                </div>
+            </div>
+
+            <!-- 3-DAY PASS -->
+            <div class="col-md-6 col-lg-4">
+                <div class="ticket-card featured-ticket">
+                    <p class="ticket-label">BEST VALUE</p>
+                    <h3>3-Day Pass</h3>
+                    <p class="ticket-price">€99</p>
+                    <p class="ticket-description">
+                        The complete festival experience.
+                    </p>
+                    <hr>
+                    <p>✓ All three festival days</p>
+                    <p>✓ Access to all stages</p>
+                    <p>✓ All activities and workshops</p>
+                    <a href="#faq" class="btn ticket-button">GET TICKETS</a>
+                </div>
+            </div>
+
+            <!-- VIP PASS -->
+            <div class="col-md-6 col-lg-4">
+                <div class="ticket-card vip-ticket">
+                    <p class="ticket-label">PREMIUM EXPERIENCE</p>
+                    <h3>VIP Pass</h3>
+                    <p class="ticket-price">€169</p>
+                    <p class="ticket-description">
+                        Enjoy the entire weekend with a little extra comfort.
+                    </p>
+                    <hr>
+                    <p>✓ All three festival days</p>
+                    <p>✓ Dedicated viewing area</p>
+                    <p>✓ Exclusive VIP facilities</p>
+                    <a href="#faq" class="btn ticket-button">GET VIP ACCESS</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="faq-section">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <p class="section-label">GOOD TO KNOW</p>
+            <h2 class="faq-title">Frequently asked questions.</h2>
+            <p class="faq-description">
+                Everything you need to know before joining us.
+            </p>
+        </div>
+
+        <div class="accordion" id="festivalFAQ">
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#faqOne">
+                        Will there be lockers or a place to store my belongings?
+                    </button>
+                </h2>
+                <div id="faqOne" class="accordion-collapse collapse show"
+                    data-bs-parent="#festivalFAQ">
+                    <div class="accordion-body">
+                        Yes, lockers will be available throughout the festival grounds for safely storing personal items.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#faqTwo">
+                        Can I leave the festival grounds and come back later?
+                    </button>
+                </h2>
+                <div id="faqTwo" class="accordion-collapse collapse"
+                    data-bs-parent="#festivalFAQ">
+                    <div class="accordion-body">
+                        Yes, re-entry is permitted with a valid festival wristband.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#faqThree">
+                        Are there age restrictions?
+                    </button>
+                </h2>
+                <div id="faqThree" class="accordion-collapse collapse"
+                    data-bs-parent="#festivalFAQ">
+                    <div class="accordion-body">
+                        The festival is open to attendees aged 16 and above. Under-18s may need parental consent.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#faqFour">
+                        Can I bring my own food and drinks?
+                    </button>
+                </h2>
+                <div id="faqFour" class="accordion-collapse collapse"
+                    data-bs-parent="#festivalFAQ">
+                    <div class="accordion-body">
+                        Outside food and drinks are not permitted, except for necessary medical or dietary requirements.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#faqFive">
+                        Are vegetarian and vegan food options available?
+                    </button>
+                </h2>
+                <div id="faqFive" class="accordion-collapse collapse"
+                    data-bs-parent="#festivalFAQ">
+                    <div class="accordion-body">
+                        Absolutely! Food trucks will offer vegetarian, vegan and other dietary options.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#faqSix">
+                        Is the festival accessible by public transport?
+                    </button>
+                </h2>
+                <div id="faqSix" class="accordion-collapse collapse"
+                    data-bs-parent="#festivalFAQ">
+                    <div class="accordion-body">
+                        Yes, the festival location will be reachable using Cluj-Napoca's public transport network.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="festival-footer">
+    <div class="container">
+
+        <div class="row g-4">
+
+            <!-- BRAND -->
+            <div class="col-lg-5">
+                <h2 class="footer-brand">NEXTGEN FEST</h2>
+                <p class="footer-tagline">
+                    Find your people. Discover your sound.
+                </p>
+                <p class="footer-location">
+                    CLUJ-NAPOCA · 23–25 JULY 2027
+                </p>
+            </div>
+
+            <!-- NAVIGATION -->
+            <div class="col-6 col-lg-3">
+                <h3 class="footer-heading">EXPLORE</h3>
+                <ul class="footer-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#lineup">Lineup</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#tickets">Tickets</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+
+            <!-- SOCIALS -->
+            
+<!-- SOCIALS -->
+<div class="col-6 col-lg-4">
+    <h3 class="footer-heading">FOLLOW US</h3>
+
+    <ul class="footer-links footer-social-links">
+        <li>
+            <a href="https://www.instagram.com/nextgenfest" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <i class="bi bi-instagram"></i>
+                Instagram
+            </a>
+        </li>
+        <li>
+            <a href="https://www.tiktok.com/@nextgenfest" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+                <i class="bi bi-tiktok"></i>
+                TikTok
+            </a>
+        </li>
+        <li>
+            <a href="https://www.facebook.com/nextgenfest" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                <i class="bi bi-facebook"></i>
+                Facebook
+            </a>
+        </li>
+    </ul>
+
+    <p class="footer-contact">
+    Contact us:
+    <a href="mailto:hello@nextgenfest.ro">hello@nextgenfest.ro</a>
+</p>
+</div>
+        <div class="footer-bottom">
+            <p>© 2027 NEXTGEN FEST. ALL RIGHTS RESERVED.</p>
+        </div>
+
+    </div>
+</footer>
+
+</main>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
